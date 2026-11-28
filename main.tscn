@@ -1,0 +1,234 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://main.gd" id="1"]
+[ext_resource type="Script" path="res://feedback_audio.gd" id="2"]
+[ext_resource type="FontFile" path="res://fonts/DejaVuSans.ttf" id="3"]
+
+[sub_resource type="Theme" id="font"]
+default_font = ExtResource("3")
+default_font_size = 18
+
+[node name="Joc" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("font")
+script = ExtResource("1")
+
+[node name="So" type="Node" parent="."]
+script = ExtResource("2")
+
+[node name="Avanç" type="Timer" parent="."]
+wait_time = 0.85
+one_shot = true
+
+[node name="Centre" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Contingut" type="VBoxContainer" parent="Centre"]
+custom_minimum_size = Vector2(608, 0)
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Títol" type="Label" parent="Centre/Contingut"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "Memòria verbal"
+horizontal_alignment = 1
+
+[node name="Instrucció" type="Label" parent="Centre/Contingut"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 19
+text = "Memoritza les paraules i selecciona-les en el mateix ordre."
+horizontal_alignment = 1
+
+[node name="Controls" type="HBoxContainer" parent="Centre/Contingut"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Nivell" type="Label" parent="Centre/Contingut/Controls"]
+layout_mode = 2
+text = "Dificultat"
+
+[node name="Dificultat" type="OptionButton" parent="Centre/Contingut/Controls"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Fàcil"
+
+[node name="Comença" type="Button" parent="Centre/Contingut/Controls"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Començar"
+
+[node name="Reinici" type="Button" parent="Centre/Contingut/Controls"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Reiniciar"
+
+[node name="Silenci" type="Button" parent="Centre/Contingut/Controls"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "So activat"
+
+[node name="Comptadors" type="Label" parent="Centre/Contingut"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Puntuació  0     ·     Encerts  0     ·     Errors  0"
+horizontal_alignment = 1
+
+[node name="Pregunta" type="PanelContainer" parent="Centre/Contingut"]
+layout_mode = 2
+
+[node name="Paraula" type="Label" parent="Centre/Contingut/Pregunta"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 44
+text = "A punt"
+horizontal_alignment = 1
+
+
+[node name="Retorn" type="Label" parent="Centre/Contingut"]
+layout_mode = 2
+text = "Prem «Començar» quan estiguis a punt."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Espai" type="CenterContainer" parent="Centre/Contingut"]
+visible = false
+layout_mode = 2
+custom_minimum_size = Vector2(608, 294)
+
+[node name="Respostes" type="GridContainer" parent="Centre/Contingut/Espai"]
+layout_mode = 2
+custom_minimum_size = Vector2(608, 0)
+columns = 3
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+
+[node name="Resposta1" type="Button" parent="Centre/Contingut/Espai/Respostes"]
+layout_mode = 2
+visible = false
+custom_minimum_size = Vector2(0, 50)
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+autowrap_mode = 3
+
+[node name="Resposta2" type="Button" parent="Centre/Contingut/Espai/Respostes"]
+layout_mode = 2
+visible = false
+custom_minimum_size = Vector2(0, 50)
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+autowrap_mode = 3
+
+[node name="Resposta3" type="Button" parent="Centre/Contingut/Espai/Respostes"]
+layout_mode = 2
+visible = false
+custom_minimum_size = Vector2(0, 50)
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+autowrap_mode = 3
+
+[node name="Resposta4" type="Button" parent="Centre/Contingut/Espai/Respostes"]
+layout_mode = 2
+visible = false
+custom_minimum_size = Vector2(0, 50)
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+autowrap_mode = 3
+
+[node name="Resposta5" type="Button" parent="Centre/Contingut/Espai/Respostes"]
+layout_mode = 2
+visible = false
+custom_minimum_size = Vector2(0, 50)
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+autowrap_mode = 3
+
+[node name="Resposta6" type="Button" parent="Centre/Contingut/Espai/Respostes"]
+layout_mode = 2
+visible = false
+custom_minimum_size = Vector2(0, 50)
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+autowrap_mode = 3
+
+[node name="Resposta7" type="Button" parent="Centre/Contingut/Espai/Respostes"]
+layout_mode = 2
+visible = false
+custom_minimum_size = Vector2(0, 50)
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+autowrap_mode = 3
+
+[node name="Resposta8" type="Button" parent="Centre/Contingut/Espai/Respostes"]
+layout_mode = 2
+visible = false
+custom_minimum_size = Vector2(0, 50)
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+autowrap_mode = 3
+
+[node name="Resposta9" type="Button" parent="Centre/Contingut/Espai/Respostes"]
+layout_mode = 2
+visible = false
+custom_minimum_size = Vector2(0, 50)
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+autowrap_mode = 3
+
+[node name="Resposta10" type="Button" parent="Centre/Contingut/Espai/Respostes"]
+layout_mode = 2
+visible = false
+custom_minimum_size = Vector2(0, 50)
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+autowrap_mode = 3
+
+[node name="Resposta11" type="Button" parent="Centre/Contingut/Espai/Respostes"]
+layout_mode = 2
+visible = false
+custom_minimum_size = Vector2(0, 50)
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+autowrap_mode = 3
+
+[node name="Resposta12" type="Button" parent="Centre/Contingut/Espai/Respostes"]
+layout_mode = 2
+visible = false
+custom_minimum_size = Vector2(0, 50)
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+autowrap_mode = 3
+
+[node name="Resposta13" type="Button" parent="Centre/Contingut/Espai/Respostes"]
+layout_mode = 2
+visible = false
+custom_minimum_size = Vector2(0, 50)
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+autowrap_mode = 3
+
+[node name="Classificació" type="Label" parent="Centre/Contingut"]
+layout_mode = 2
+text = "Tres millors puntuacions"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 19
+
+[node name="Marques" type="Label" parent="Centre/Contingut"]
+layout_mode = 2
+text = "—"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 16
+
+[node name="BaixaResultats" type="Button" parent="Centre/Contingut"]
+layout_mode = 2
+visible = false
+text = "Baixa l’últim resultat"

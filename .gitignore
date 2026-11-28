@@ -1,0 +1,34 @@
+# Godot project cache and exports
+.godot/
+.import/
+.mono/
+build/
+dist/
+export_credentials.cfg
+exported/
+
+# Local scores, sessions, and result exports
+user_data/
+results/
+cognitive-results/
+high_scores.cfg
+sessions.json
+cognitive-results.json
+*.json.tmp
+
+# Credentials, editor files, and temporary files
+.env
+.env.*
+credentials.local.*
+*.keystore
+*.p12
+*.pem
+*.key
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
