@@ -68,6 +68,22 @@ The game interface, instructions, vocabulary, and feedback are in Catalan. The b
 
 This game is intended for cognitive practice. It is not a validated clinical assessment tool and should not be used for diagnosis or clinical decision-making.
 
+## Odoo Integration
+
+Play inside [Cognitive Games for Odoo 18 Community](https://github.com/domadordelvent/odoo-cognitive-games) from **Cognitive Games → Play**. Completed sessions sync to the signed-in account and appear in **Results** and **Statistics**.
+
+![Game running inside Cognitive Games Play](screenshots/odoo/play.png)
+
+*Play shows the original game running inside Odoo 18 Community.*
+
+![Odoo Results showing fictional game sessions](screenshots/odoo/results.png)
+
+*Results lists fictional sessions and the metrics recorded by the game.*
+
+![Odoo Statistics showing score and average accuracy over time](screenshots/odoo/statistics.png)
+
+*Statistics shows the native charts for score and average accuracy side by side.*
+
 ## License
 
 The project code is licensed under the [MIT License](LICENSE). The bundled DejaVu Sans font is distributed under its [third-party license](fonts/LICENSE.txt).
