@@ -12,6 +12,10 @@ A verbal sequence memory game built with **Godot 4.7.2** and **GDScript**. Memor
 
 *Feedback after recalling a full sequence in order.*
 
+## Video demonstration
+
+[Watch the Verbal Memory gameplay demonstration on YouTube.](https://youtu.be/v3jqCCMcEZs)
+
 ## How to play
 
 1. Choose a difficulty and press **Començar** (Start).
