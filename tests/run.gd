@@ -82,7 +82,7 @@ func run() -> void:
 	var view = Scene.instantiate()
 	root.add_child(view)
 	check(view.phase == view.Phase.MENU and not view.start.disabled, "Start menu missing")
-	view.start.pressed.emit()
+	view.cover.launch.pressed.emit()
 	check(view.phase == view.Phase.STIMULUS and not view.buttons[0].visible, "Choices revealed during stimulus")
 	view.advance.timeout.emit()
 	view.advance.timeout.emit()
@@ -102,7 +102,7 @@ func run() -> void:
 	await process_frame
 	await process_frame
 	check(view.advance.is_stopped(), "An interrupted presentation timer was restarted")
-	view.start.pressed.emit()
+	view.cover.launch.pressed.emit()
 	check(view.game.sequence.size() == 7, "Advanced selection failed")
 	for index in 7:
 		view.advance.timeout.emit()
